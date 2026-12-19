@@ -1,0 +1,2002 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GES Archive | Entrepreneurship Cell, IIT Kharagpur</title>
+  <meta name="description" content="A collection of Global Entrepreneurship Summit editions, ideas, people, and archival moments from Entrepreneurship Cell, IIT Kharagpur.">
+  <meta name="theme-color" content="#0E0A0A">
+  <link rel="icon" type="image/png" href="assets/ecell-mark.png">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ecell-theme');
+        var sysLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        var theme = (saved === 'light' || saved === 'dark') ? saved : (sysLight ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#FCFBF7' : '#0E0A0A');
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    @font-face {
+      font-family: 'Ranade';
+      src: url('assets/fonts/Ranade-Light.woff2') format('woff2');
+      font-weight: 300;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Ranade';
+      src: url('assets/fonts/Ranade-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Ranade';
+      src: url('assets/fonts/Ranade-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Ranade';
+      src: url('assets/fonts/Ranade-Bold.woff2') format('woff2');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Clash Display';
+      src: url('assets/fonts/ClashDisplay-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Clash Display';
+      src: url('assets/fonts/ClashDisplay-Semibold.woff2') format('woff2');
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Clash Display';
+      src: url('assets/fonts/ClashDisplay-Bold.woff2') format('woff2');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* ===== COLLECTION 4: MIDNIGHT IRON & CRIMSON EMBER (LIGHT + DARK) ===== */
+    :root {
+      color-scheme: dark;
+      --canvas: #0E0A0A;
+      --canvas-deep: #090606;
+      --surface: #181212;
+      --surface-2: #221A1A;
+      --surface-3: #2C2121;
+      --dock-bg: rgba(24, 18, 18, 0.9);
+      --ink: #F4ECEA;
+      --ink-soft: #C8B7B4;
+      --muted: #AA9895;
+      --accent: #E2B857;
+      --accent-bright: #F0CE7A;
+      --accent-ink: #1A1205;
+      --hairline: rgba(255, 255, 255, 0.06);
+      --hairline-strong: rgba(255, 255, 255, 0.11);
+      --lip: rgba(255, 240, 236, 0.07);
+      --elev: 0 18px 40px -16px rgba(0, 0, 0, 0.72), inset 0 1px 0 var(--lip);
+      --font-display: "Goku", "Clash Display", "Ranade", system-ui, sans-serif;
+      --font-sans: "Ranade", system-ui, -apple-system, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --gutter: clamp(1.25rem, 5vw, 5.5rem);
+      --maxw: 82rem;
+    }
+
+    [data-theme="light"] {
+      color-scheme: light;
+      --canvas: #FFFFFF;
+      --canvas-deep: #FDFCF9;
+      --surface: #FFFFFF;
+      --surface-2: #FAF8F3;
+      --surface-3: #F4F0E8;
+      --dock-bg: rgba(255, 255, 255, 0.96);
+      --ink: #1F1914;
+      --ink-soft: #4F453B;
+      --muted: #5C4E42;
+      --accent: #825A12;
+      --accent-bright: #78500F;
+      --accent-ink: #FFFFFF;
+      --hairline: rgba(130, 90, 18, 0.13);
+      --hairline-strong: rgba(130, 90, 18, 0.28);
+      --lip: #FFFFFF;
+      --elev: 0 14px 34px -16px rgba(35, 27, 18, 0.09), 0 2px 8px -2px rgba(35, 27, 18, 0.04);
+    }
+
+    [data-theme="light"] body {
+      background-image:
+        radial-gradient(ellipse 85% 50% at 50% 0%, rgba(218, 184, 102, 0.055), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 15% 55%, rgba(166, 119, 30, 0.025), transparent 60%);
+    }
+
+    [data-theme="light"] .header-index,
+    [data-theme="light"] .text-link {
+      background: linear-gradient(135deg, #E2B857 0%, #B88624 100%);
+      color: #1F170E;
+      box-shadow: 0 10px 22px -10px rgba(35, 27, 18, 0.24), inset 0 1px 0 rgba(255, 252, 240, 0.6);
+    }
+
+    [data-theme="light"] .main-nav a:hover {
+      background: rgba(166, 119, 30, 0.1);
+      color: #785212;
+    }
+
+    [data-theme="light"] .logo-theme-adaptive {
+      filter: brightness(0);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+      background: var(--canvas);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background: var(--canvas);
+      background-image:
+        radial-gradient(ellipse 75% 48% at 72% 8%, rgba(224, 90, 71, 0.06), transparent 64%),
+        radial-gradient(ellipse 55% 42% at 12% 52%, rgba(224, 90, 71, 0.03), transparent 64%);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: clip;
+      transition: background-color 260ms ease, color 260ms ease;
+    }
+
+    a { color: inherit; text-decoration: none; touch-action: manipulation; }
+    button, input { font: inherit; color: inherit; touch-action: manipulation; }
+    img { display: block; max-width: 100%; }
+    [hidden] { display: none !important; }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--accent-bright);
+      outline-offset: 3px;
+    }
+
+    /* ===== UNIFIED STICKY HEADER (MATCHING MAIN SITE) ===== */
+    .top-nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 80;
+      display: flex;
+      justify-content: center;
+      padding: max(0.75rem, env(safe-area-inset-top)) max(var(--gutter), env(safe-area-inset-right)) 0.45rem max(var(--gutter), env(safe-area-inset-left));
+      pointer-events: none;
+      transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1), opacity 260ms ease;
+      will-change: transform, opacity;
+    }
+
+    .top-nav-wrap.is-nav-hidden {
+      transform: translateY(calc(-100% - 18px));
+      opacity: 0;
+    }
+
+    .top-nav-wrap.is-nav-hidden .site-header {
+      pointer-events: none;
+    }
+
+    .site-header {
+      pointer-events: auto;
+      width: 100%;
+      max-width: var(--maxw);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.48rem 0.75rem 0.48rem 1.05rem;
+      border-radius: 999px;
+      background: var(--dock-bg);
+      backdrop-filter: blur(18px) saturate(1.25);
+      -webkit-backdrop-filter: blur(18px) saturate(1.25);
+      box-shadow: var(--elev);
+    }
+
+    .wordmark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-shrink: 0;
+    }
+
+    .wordmark-full-logo {
+      height: clamp(24px, 2.5vw, 31px);
+      width: auto;
+      object-fit: contain;
+      display: block;
+      transition: filter 220ms ease;
+    }
+
+    .wordmark-sub {
+      color: var(--accent-bright);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.34rem 0.72rem;
+      border-radius: 6px;
+      background: var(--surface-2);
+    }
+
+    .main-nav {
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .main-nav a {
+      position: relative;
+      z-index: 1;
+      padding: 0.5rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      white-space: nowrap;
+      transition: color 180ms ease, background-color 180ms ease;
+    }
+
+    .main-nav a:hover { color: var(--ink); background: rgba(224, 90, 71, 0.14); }
+    .main-nav a.is-active { color: var(--ink); }
+
+    .main-nav__pill-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      pointer-events: none;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #160806;
+      clip-path: inset(0 100% 0 0 round 999px);
+      transition: clip-path 380ms cubic-bezier(0.23, 0.78, 0.18, 1);
+      will-change: clip-path;
+    }
+
+    [data-theme="light"] .main-nav__pill-overlay {
+      background: linear-gradient(135deg, #825A12 0%, #61420B 100%);
+      color: #FFFFFF;
+    }
+
+    .main-nav__pill-clone {
+      padding: 0.5rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: inherit;
+      white-space: nowrap;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .header-home {
+      padding: 0.5rem 0.95rem;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      background: var(--surface-2);
+      white-space: nowrap;
+      transition: color 180ms ease, background-color 180ms ease;
+    }
+
+    .header-home:hover { color: var(--ink); background: var(--surface-3); }
+
+    /* Theme-Matched iOS-Style Micro-Interaction Circular Toggle */
+    .theme-toggle-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 123, 102, 0.34);
+      background: radial-gradient(circle at 30% 30%, #261817 0%, #120B0B 100%);
+      color: #FFF0EB;
+      cursor: pointer;
+      flex-shrink: 0;
+      overflow: hidden;
+      box-shadow: inset 0 1px 0 rgba(255, 224, 214, 0.12), 0 4px 12px rgba(0, 0, 0, 0.45);
+      transition: background 300ms cubic-bezier(0.4, 0, 0.2, 1), border-color 300ms ease, box-shadow 300ms ease, transform 240ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .theme-toggle-btn:hover { transform: scale(1.07); border-color: rgba(255, 123, 102, 0.58); }
+    .theme-toggle-btn:active { transform: scale(0.92); }
+    [data-theme="light"] .theme-toggle-btn {
+      background: radial-gradient(circle at 30% 30%, #FFFDF8 0%, #F3EAD4 100%);
+      border-color: rgba(130, 90, 18, 0.3);
+      color: #825A12;
+      box-shadow: 0 5px 14px rgba(97, 66, 11, 0.14), inset 0 1px 0 #FFFFFF;
+    }
+
+    .toggle-icon {
+      width: 17px;
+      height: 17px;
+      display: block;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    [data-theme="light"] .toggle-icon { transform: rotate(180deg); }
+
+    ::view-transition-old(root),
+    ::view-transition-new(root) {
+      animation: none;
+      mix-blend-mode: normal;
+    }
+    ::view-transition-new(root) { z-index: 9999; }
+    ::view-transition-old(root) { z-index: 1; }
+
+    .header-index {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 1.05rem;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #FF7B66 0%, #E05A47 100%);
+      color: #160806;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      box-shadow: 0 10px 22px -10px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      border: none;
+      background: var(--surface-2);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 16px;
+      height: 1.8px;
+      background: var(--ink);
+      border-radius: 2px;
+    }
+
+    .section-shell {
+      width: 100%;
+      max-width: var(--maxw);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent-bright);
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      width: 100%;
+      max-width: var(--maxw);
+      margin-inline: auto;
+      padding: clamp(1.5rem, 3vw, 2.5rem) var(--gutter) clamp(2.5rem, 5vw, 3.75rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: clamp(2rem, 4vw, 3.25rem);
+    }
+
+    .hero-topline,
+    .hero-bottomline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      padding-block: 0.5rem;
+    }
+
+    .hero-main {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: center;
+    }
+
+    .hero-copy .eyebrow { margin-bottom: 1rem; }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(3.1rem, 1.8rem + 4.8vw, 6.1rem);
+      font-weight: 600;
+      line-height: 0.95;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent-bright);
+    }
+
+    .hero-description {
+      margin-top: 1.35rem;
+      max-width: 44ch;
+      color: var(--ink-soft);
+      font-size: clamp(0.98rem, 0.92rem + 0.25vw, 1.12rem);
+      line-height: 1.68;
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-top: 1.85rem;
+      padding: 0.92rem 1.8rem;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #FF7B66 0%, #E05A47 100%);
+      color: #160806;
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      box-shadow: 0 10px 22px -10px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.42);
+      transition: filter 180ms ease, transform 180ms var(--ease-expo);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .text-link:hover { filter: brightness(1.06); transform: translateY(-2px); }
+    }
+
+    .hero-art { position: relative; }
+
+    .hero-art-frame {
+      position: relative;
+      height: clamp(300px, 34vw, 430px);
+      border-radius: 18px;
+      overflow: hidden;
+      background: var(--surface);
+      box-shadow: var(--elev);
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: contrast(1.06) saturate(0.95);
+    }
+
+    .hero-image-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(14, 10, 10, 0.88) 0%, rgba(14, 10, 10, 0.15) 48%, transparent 100%);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .image-caption {
+      position: absolute;
+      left: 1.25rem;
+      bottom: 1.15rem;
+      z-index: 3;
+      padding: 0.36rem 0.88rem;
+      border-radius: 999px;
+      background: rgba(24, 18, 18, 0.9);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: #FFF4F1;
+    }
+
+    .hero-side-note {
+      margin-top: 0.85rem;
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+    }
+
+    /* ===== EDITORIAL STRIP ===== */
+    .motion-strip {
+      background: var(--surface);
+      padding: 1.15rem var(--gutter);
+    }
+
+    .ticker-track {
+      max-width: var(--maxw);
+      margin-inline: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem 1.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      color: var(--ink-soft);
+    }
+
+    .ticker-track b {
+      color: var(--accent-bright);
+      font-size: 0.95rem;
+    }
+
+    /* ===== SECTION LABELS ===== */
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      padding-bottom: 1.15rem;
+      margin-bottom: 2.25rem;
+      border-bottom: 1px solid var(--hairline);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--ink-soft);
+    }
+
+    .section-label span:first-child { color: var(--accent-bright); }
+
+    /* ===== 01 INTRO ===== */
+    .intro-section {
+      padding-top: clamp(3.5rem, 6.5vw, 5.5rem);
+      padding-bottom: clamp(3.5rem, 6.5vw, 5.5rem);
+    }
+
+    .intro-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(1.75rem, 4vw, 3.5rem);
+      align-items: start;
+    }
+
+    .intro-content h2,
+    .section-heading h2,
+    .memories-heading h2,
+    .detail-intro h2,
+    .detail-highlights h2,
+    .detail-gallery-section h2,
+    .detail-resources h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 1.4rem + 2vw, 3.25rem);
+      font-weight: 600;
+      line-height: 1.06;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    .intro-content h2 em,
+    .section-heading h2 em,
+    .memories-heading h2 em {
+      font-style: normal;
+      color: var(--accent-bright);
+    }
+
+    .intro-text { display: grid; gap: 1rem; color: var(--ink-soft); font-size: 0.98rem; line-height: 1.72; }
+
+    /* ===== 02 EDITIONS & 3D FLIP CARDS ===== */
+    .editions-section {
+      padding-top: 1rem;
+      padding-bottom: clamp(4rem, 7vw, 6.25rem);
+    }
+
+    .section-heading,
+    .memories-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .section-heading .eyebrow,
+    .memories-heading .eyebrow { margin-bottom: 0.75rem; }
+
+    .heading-note,
+    .memories-heading > p {
+      max-width: 30ch;
+      color: var(--ink-soft);
+      font-size: 0.9rem;
+      line-height: 1.68;
+    }
+
+    .archive-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 0.95rem 0;
+      margin-bottom: 1.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--accent-bright);
+    }
+
+    .archive-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
+      background: var(--surface);
+      box-shadow: var(--elev);
+    }
+
+    .archive-controls input {
+      width: 155px;
+      border: 0;
+      outline: 0;
+      background: transparent;
+      color: var(--ink);
+      font-size: 0.95rem;
+    }
+
+    .archive-controls input::placeholder { color: var(--muted); opacity: 1; font-size: 0.85rem; }
+    .search-symbol { color: var(--accent-bright); font-size: 1rem; }
+
+    .edition-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+      align-items: stretch;
+    }
+
+    .flip-card {
+      min-width: 0;
+      height: 390px;
+      perspective: 1200px;
+    }
+
+    .flip-inner {
+      position: relative;
+      height: 100%;
+      width: 100%;
+      transform-style: preserve-3d;
+      transition: transform 720ms var(--ease-expo);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .flip-card:hover .flip-inner { transform: rotateY(180deg); }
+    }
+    .flip-card:focus-within .flip-inner,
+    .flip-card.is-flipped .flip-inner { transform: rotateY(180deg); }
+
+    .card-face {
+      position: absolute;
+      inset: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      box-shadow: var(--elev);
+    }
+
+    .card-front {
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-image-wrap {
+      height: 70%;
+      position: relative;
+      overflow: hidden;
+      background: #120D0D;
+    }
+
+    .card-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: relative;
+      z-index: 2;
+      filter: contrast(1.06) saturate(0.95);
+    }
+
+    .card-image-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 0.4rem;
+      color: #F4ECEA;
+      background: radial-gradient(circle at 50% 45%, #241919 0%, #110C0C 100%);
+    }
+
+    .card-image-fallback strong {
+      font-family: var(--font-display);
+      font-size: 3.4rem;
+      font-weight: 600;
+      color: #FF9F8F;
+    }
+
+    .card-image-fallback span {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      color: #DDD0CE;
+    }
+
+    .card-front-bottom {
+      min-height: 30%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 1.1rem 1.25rem;
+      background: var(--surface);
+    }
+
+    .card-year {
+      font-family: var(--font-display);
+      font-size: 2.15rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .card-edition-label {
+      display: block;
+      margin-top: 0.35rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      color: var(--accent-bright);
+    }
+
+    .flip-trigger {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: none;
+      background: var(--surface-2);
+      color: var(--accent-bright);
+      cursor: pointer;
+      font-size: 1rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+
+    .flip-trigger:hover { background: var(--accent); color: var(--accent-ink); }
+
+    .card-back {
+      transform: rotateY(180deg);
+      padding: 1.75rem;
+      background: var(--surface-2);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .back-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      color: var(--accent-bright);
+    }
+
+    .card-back h3 {
+      font-family: var(--font-display);
+      font-size: 2.15rem;
+      font-weight: 600;
+      margin: 0.9rem 0 0.65rem;
+      color: var(--ink);
+    }
+
+    .card-back p {
+      color: var(--ink-soft);
+      font-size: 0.88rem;
+      line-height: 1.62;
+    }
+
+    .card-back p + p { margin-top: 0.55rem; color: var(--muted); }
+
+    .explore-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 1rem;
+      color: var(--accent-bright);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+    }
+
+    .explore-link span:last-child { font-size: 1.15rem; }
+    .explore-link:hover { color: var(--ink); }
+
+    .archive-note {
+      margin-top: 1.65rem;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      letter-spacing: 0.01em;
+      color: var(--ink-soft);
+    }
+
+    .no-results {
+      grid-column: 1 / -1;
+      padding: 2.75rem;
+      text-align: center;
+      color: var(--ink-soft);
+      border-radius: 14px;
+      background: var(--surface);
+      box-shadow: var(--elev);
+    }
+
+    /* ===== 03 MEMORIES ===== */
+    .memories-section {
+      background: var(--canvas-deep);
+      padding: clamp(3.5rem, 6.5vw, 5.5rem) 0;
+    }
+
+    .memory-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .memory {
+      height: 290px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 14px;
+      background: var(--surface);
+      box-shadow: var(--elev);
+    }
+
+    .memory-large { height: 340px; }
+
+    .memory img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: relative;
+      z-index: 2;
+      transition: transform 500ms var(--ease-expo);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .memory:hover img { transform: scale(1.04); }
+    }
+
+    .memory::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(to top, rgba(14, 10, 10, 0.85) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    .memory figcaption {
+      position: absolute;
+      z-index: 3;
+      left: 1rem;
+      bottom: 0.9rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(14, 10, 10, 0.85);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: #FFF4F1;
+    }
+
+    /* ===== INDIVIDUAL EDITION DETAIL VIEW ===== */
+    .edition-view { min-height: 100vh; }
+
+    .edition-topbar {
+      width: 100%;
+      max-width: var(--maxw);
+      margin-inline: auto;
+      padding: 1.35rem var(--gutter);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+    }
+
+    .back-link { color: var(--accent-bright); font-weight: 700; }
+    .back-link:hover { color: var(--ink); }
+
+    .edition-hero {
+      width: 100%;
+      max-width: var(--maxw);
+      margin-inline: auto;
+      padding: clamp(2.5rem, 5vw, 4.5rem) var(--gutter);
+      display: grid;
+      grid-template-columns: 1fr 0.85fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+
+    .edition-hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      line-height: 0.96;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .edition-theme {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      color: var(--accent-bright);
+      margin-top: 1rem;
+    }
+
+    .edition-date {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      color: var(--ink-soft);
+      margin-top: 0.75rem;
+      letter-spacing: 0.12em;
+    }
+
+    .edition-hero-image {
+      height: 300px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--surface);
+      box-shadow: var(--elev);
+      position: relative;
+    }
+
+    .edition-hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: relative;
+      z-index: 2;
+    }
+
+    .detail-intro {
+      padding-top: 3rem;
+      padding-bottom: 3rem;
+      display: grid;
+      grid-template-columns: 0.55fr 1fr;
+      gap: 2.5rem;
+    }
+
+    .detail-intro p {
+      margin-top: 1rem;
+      color: var(--ink-soft);
+      font-size: 0.98rem;
+      line-height: 1.72;
+      max-width: 62ch;
+    }
+
+    .detail-highlights { padding-top: 1.5rem; padding-bottom: 4rem; }
+    .detail-highlights h2,
+    .detail-gallery-section h2,
+    .detail-resources h2 { margin-bottom: 1.75rem; }
+
+    .detail-highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.15rem;
+    }
+
+    .detail-highlight {
+      padding: 1.5rem;
+      border-radius: 14px;
+      background: var(--surface);
+      box-shadow: var(--elev);
+    }
+
+    .detail-highlight span {
+      color: var(--accent-bright);
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 600;
+    }
+
+    .detail-highlight h3 {
+      font-size: 1.05rem;
+      margin: 0.85rem 0 0.45rem;
+      color: var(--ink);
+    }
+
+    .detail-highlight p {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      line-height: 1.62;
+    }
+
+    .detail-gallery-section {
+      background: var(--canvas-deep);
+      padding: 4rem 0;
+    }
+
+    .detail-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .detail-gallery figure {
+      height: 240px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--surface);
+      box-shadow: var(--elev);
+    }
+
+    .detail-gallery img { width: 100%; height: 100%; object-fit: cover; }
+
+    .gallery-empty,
+    .resource-empty {
+      grid-column: 1 / -1;
+      padding: 2rem;
+      border: 1px dashed var(--hairline-strong);
+      border-radius: 12px;
+      text-align: center;
+      color: var(--ink-soft);
+      font-size: 0.9rem;
+    }
+
+    .detail-resources { padding-top: 4rem; padding-bottom: 4.5rem; }
+    .detail-resource-list { border-top: 1px solid var(--hairline); }
+
+    .resource-row {
+      padding: 1.15rem 0.25rem;
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--hairline);
+      font-size: 0.94rem;
+    }
+
+    .resource-row span:last-child { color: var(--accent-bright); }
+
+    /* ===== UNIFIED 4-COLUMN FOOTER ===== */
+    .editorial-footer {
+      position: relative;
+      z-index: 4;
+      width: 100%;
+      background: linear-gradient(180deg, #121010 0%, #090808 100%);
+      border-top: 1px solid rgba(255, 214, 150, 0.16);
+      padding-top: clamp(3rem, 5.5vw, 4.25rem);
+      padding-bottom: max(2rem, env(safe-area-inset-bottom));
+    }
+
+    [data-theme="light"] .editorial-footer {
+      background: linear-gradient(180deg, #F3EDE0 0%, #EAE2D0 100%);
+      border-top-color: rgba(130, 90, 18, 0.18);
+    }
+
+    .editorial-footer__inner {
+      width: 100%;
+      max-width: var(--maxw);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    .editorial-footer__grid {
+      display: grid;
+      grid-template-columns: 1.45fr 0.8fr 1.25fr 0.8fr;
+      gap: clamp(2rem, 4vw, 3.25rem);
+      align-items: start;
+    }
+
+    .footer-logo-full {
+      height: 44px;
+      width: auto;
+      max-width: 240px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .footer-brand__tagline {
+      margin: 1rem 0 1.35rem;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--ink-soft);
+    }
+
+    .footer-socials { display: flex; align-items: center; gap: 0.65rem; }
+
+    .footer-social-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      color: var(--ink);
+      text-decoration: none;
+      transition: color 200ms ease, background-color 200ms ease, transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .footer-social-link svg { width: 18px; height: 18px; }
+
+    @media (hover: hover) and (pointer: fine) {
+      .footer-social-link:hover { color: var(--accent-ink); background: var(--accent); transform: translateY(-2px); }
+    }
+
+    .footer-col__heading {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0 0 1rem;
+    }
+
+    .footer-col__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.65rem; }
+    .footer-col__list a { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.94rem; font-weight: 500; color: var(--ink-soft); text-decoration: none; transition: color 180ms ease, transform 180ms cubic-bezier(0.16, 1, 0.3, 1); }
+    .footer-col__list a:hover { color: var(--accent); transform: translateX(3px); }
+
+    .footer-connect__item { display: flex; align-items: flex-start; gap: 0.65rem; font-size: 0.92rem; line-height: 1.55; color: var(--ink-soft); }
+    .footer-connect__item + .footer-connect__item { margin-top: 0.85rem; }
+    .footer-connect__icon { width: 17px; height: 17px; color: var(--accent); flex-shrink: 0; margin-top: 0.22rem; }
+    .footer-connect__item a { color: var(--ink); text-decoration: none; word-break: break-word; }
+    .footer-connect__item a:hover { color: var(--accent); }
+    .footer-connect__name { display: block; font-size: 0.72rem; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
+
+    .editorial-footer__bottom {
+      margin-top: clamp(2rem, 4vw, 2.75rem);
+      padding-top: 1.35rem;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 960px) { .editorial-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .editorial-footer__grid { grid-template-columns: 1fr; } .editorial-footer { padding-bottom: max(2.5rem, calc(1.5rem + env(safe-area-inset-bottom))); } }
+
+    @media (max-width: 960px) {
+      .hero-main,
+      .intro-content,
+      .edition-hero,
+      .detail-intro { grid-template-columns: 1fr; }
+      .edition-grid,
+      .detail-highlight-grid,
+      .detail-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .memory-grid { grid-template-columns: 1fr 1fr; }
+      .memory-large { grid-column: 1 / -1; height: 280px; }
+    }
+
+    @media (max-width: 780px) {
+      .main-nav {
+        display: none;
+        position: absolute;
+        top: calc(100% + 0.5rem);
+        left: var(--gutter);
+        right: var(--gutter);
+        padding: 0.85rem;
+        border-radius: 14px;
+        background: var(--surface);
+        box-shadow: var(--elev);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.25rem;
+      }
+      .main-nav.open { display: flex; }
+      .main-nav__pill-overlay { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .header-index { display: none; }
+      .section-heading,
+      .memories-heading { flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (max-width: 600px) {
+      .edition-grid,
+      .detail-highlight-grid,
+      .detail-gallery,
+      .memory-grid { grid-template-columns: 1fr; }
+      .memory, .memory-large { height: 230px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ticker-track { animation: none; }
+      .flip-inner, .top-nav-wrap, .main-nav__pill-overlay, .toggle-icon { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-nav-wrap">
+    <header class="site-header">
+      <a class="wordmark" href="ges-archive.html">
+        <img class="wordmark-full-logo logo-theme-adaptive" src="assets/ecell-logo-full.png" width="685" height="134" alt="Entrepreneurship Cell, IIT Kharagpur">
+        <span class="wordmark-sub">GES Archive</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Archive Navigation">
+        <a href="#home" class="is-active">Home</a>
+        <a href="#editions">Editions</a>
+        <a href="#memories">Memories</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle-btn" id="themeToggle" type="button" aria-label="Switch to light mode" title="Toggle Light / Dark theme">
+          <svg class="toggle-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 3A9 9 0 0 1 12 21V3Z" fill="currentColor"/>
+          </svg>
+        </button>
+        <a class="header-home" href="index.html">&#8592; Main Site</a>
+        <a class="header-index" href="#editions">Explore Archive <span>&#8599;</span></a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <main id="archive-view">
+    <section class="hero" id="home">
+      <div class="hero-topline">
+        <span>GLOBAL ENTREPRENEURSHIP SUMMIT</span>
+        <span>IIT KHARAGPUR</span>
+      </div>
+
+      <div class="hero-main">
+        <div class="hero-copy">
+          <h1>GES<br><em>Archive.</em></h1>
+          <p class="hero-description">
+            A collection of editions, ideas, people, and moments
+            that have shaped the Global Entrepreneurship Summit.
+          </p>
+          <a href="#editions" class="text-link">
+            <span>Explore The Editions</span>
+            <span aria-hidden="true">&#8595;</span>
+          </a>
+        </div>
+
+        <div class="hero-art">
+          <div class="hero-art-frame">
+            <img src="assets/work_1_md-DT05Q56C.jpg" width="4000" height="3000" alt="Global Entrepreneurship Summit evening keynote at IIT Kharagpur" class="hero-image" loading="eager">
+            <div class="hero-image-scrim" aria-hidden="true"></div>
+            <span class="image-caption">IDEAS INTO ENTERPRISE</span>
+          </div>
+          <div class="hero-side-note">A LEGACY IN MOTION &middot; EST. 2006</div>
+        </div>
+      </div>
+
+      <div class="hero-bottomline">
+        <span>INNOVATION &middot; INITIATIVE &middot; IMPACT</span>
+        <span>SCROLL TO DISCOVER &#8595;</span>
+      </div>
+    </section>
+
+    <section class="motion-strip" aria-label="GES archive themes">
+      <div class="ticker-track">
+        <span>GLOBAL ENTREPRENEURSHIP SUMMIT</span>
+        <b>&#10035;</b>
+        <span>IDEAS INTO ENTERPRISE</span>
+        <b>&#10035;</b>
+        <span>TWENTY YEARS OF INNOVATION</span>
+      </div>
+    </section>
+
+    <section class="intro-section section-shell">
+      <div class="intro-content">
+        <h2>More than an event.<br><em>A continuing story.</em></h2>
+        <div class="intro-text">
+          <p>
+            The Global Entrepreneurship Summit brings together
+            entrepreneurial minds, emerging ideas, and people
+            working to build what comes next.
+          </p>
+          <p>
+            This archive documents its editions through their
+            themes, experiences, highlights, and memories.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="editions-section section-shell" id="editions">
+      <div class="section-heading">
+        <div>
+          <h2>Every edition.<br><em>Its own story.</em></h2>
+        </div>
+        <p class="heading-note">
+          Turn a card to discover an edition.
+          Select Explore Edition to view its highlights and gallery.
+        </p>
+      </div>
+
+      <div class="archive-toolbar">
+        <span id="edition-count">3 EDITIONS</span>
+      </div>
+
+      <div class="edition-grid" id="edition-grid"></div>
+
+      <p class="archive-note">
+        Edition information and archival photographs are curated alongside official E-Cell IIT Kharagpur summit records.
+      </p>
+    </section>
+
+    <section class="memories-section" id="memories">
+      <div class="section-shell">
+        <div class="memories-heading">
+          <div>
+            <h2>Scenes from<br><em>the journey.</em></h2>
+          </div>
+          <p>
+            A visual collection of summit moments across two decades of Global Entrepreneurship Summit editions at IIT Kharagpur.
+          </p>
+        </div>
+
+        <div class="memory-grid">
+          <figure class="memory memory-large">
+            <img src="assets/work_1_md-DT05Q56C.jpg" width="4000" height="3000" alt="Global Entrepreneurship Summit evening amphitheater keynote" loading="lazy">
+            <figcaption>THE SUMMIT</figcaption>
+          </figure>
+          <figure class="memory">
+            <img src="assets/work_6_md-DsmfKfjs.jpg" width="1920" height="1279" alt="Founders and attendees networking at GES" loading="lazy">
+            <figcaption>THE PEOPLE</figcaption>
+          </figure>
+          <figure class="memory">
+            <img src="assets/work_9_a_md-COQfNM1A.jpg" width="1920" height="1279" alt="Speaker conversation with the IIT Kharagpur community" loading="lazy">
+            <figcaption>THE COMMUNITY</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <main id="edition-view" class="edition-view" hidden>
+    <div class="edition-topbar">
+      <a href="ges-archive.html" class="back-link">&#8592; BACK TO ALL EDITIONS</a>
+      <span>GES ARCHIVE &middot; IIT KHARAGPUR</span>
+    </div>
+
+    <section class="edition-hero">
+      <div class="edition-hero-copy">
+        <h1 id="detail-year">GES 2025</h1>
+        <p class="edition-theme" id="detail-theme">Edition theme</p>
+        <p class="edition-date" id="detail-date">IIT Kharagpur</p>
+      </div>
+      <div class="edition-hero-image">
+        <img id="detail-cover" src="assets/work_1_md-DT05Q56C.jpg" alt="GES edition cover">
+      </div>
+    </section>
+
+    <section class="detail-intro section-shell">
+      <div>
+        <h2 id="detail-heading">A chapter in the journey.</h2>
+      </div>
+      <div>
+        <p id="detail-description"></p>
+      </div>
+    </section>
+
+    <section class="detail-highlights section-shell">
+      <h2>Edition highlights.</h2>
+      <div class="detail-highlight-grid" id="detail-highlights"></div>
+    </section>
+
+    <section class="detail-gallery-section">
+      <div class="section-shell">
+        <h2>Through the lens.</h2>
+        <div class="detail-gallery" id="detail-gallery"></div>
+      </div>
+    </section>
+
+    <section class="detail-resources section-shell">
+      <h2>Explore further.</h2>
+      <div id="detail-resources" class="detail-resource-list"></div>
+    </section>
+  </main>
+
+  <!-- 4-Column Editorial Footer (Shared across Archive Home & Edition Detail) -->
+  <footer class="editorial-footer">
+    <div class="editorial-footer__inner">
+      <div class="editorial-footer__grid">
+        <div>
+          <a href="index.html#home-section" aria-label="Entrepreneurship Cell, IIT Kharagpur Home">
+            <img class="footer-logo-full logo-theme-adaptive" src="assets/ecell-logo-full.png" width="685" height="134" alt="Entrepreneurship Cell, IIT Kharagpur" loading="lazy" decoding="async">
+          </a>
+
+          <p class="footer-brand__tagline">Building an Enterprising India.</p>
+
+          <div class="footer-socials" aria-label="Social Media Links">
+            <a href="https://www.facebook.com/ecell.iitkgp/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            </a>
+            <a href="https://x.com/ecelliitkgp" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="X">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/ecellkgp/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3A1.96 1.96 0 0 0 3.3 4.96c0 1.08.87 1.96 1.95 1.96a1.96 1.96 0 0 0 1.96-1.96A1.96 1.96 0 0 0 5.25 3zM20.7 13.38c0-3.15-1.68-4.62-3.92-4.62-1.8 0-2.61 1-3.06 1.69V8.5h-3.38c.04.95 0 11.5 0 11.5h3.38v-6.42c0-.34.03-.69.13-.93.27-.69.89-1.4 1.93-1.4 1.36 0 1.9 1.05 1.9 2.58V20H21v-6.62h-.3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/iitkgp_ecell/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col__heading">Explore</h3>
+          <ul class="footer-col__list">
+            <li><a href="index.html#about-section">About Us</a></li>
+            <li><a href="index.html#impact-counters">Impact</a></li>
+            <li><a href="index.html#services-section">Initiatives</a></li>
+            <li><a href="index.html#journal-section">Gallery</a></li>
+            <li><a href="ges-archive.html">GES Archive ↗</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__heading">Connect</h3>
+          <div class="footer-connect__item">
+            <svg class="footer-connect__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+            <span>Entrepreneurship Cell,<br>IIT Kharagpur<br>West Bengal, India - 721302</span>
+          </div>
+          <div class="footer-connect__item">
+            <svg class="footer-connect__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <div>
+              <span class="footer-connect__name">Chaitanya Ghuge</span>
+              <a href="mailto:ghuge.chaitanya@ecell-iitkgp.co.in">ghuge.chaitanya@ecell-iitkgp.co.in</a>
+            </div>
+          </div>
+          <div class="footer-connect__item">
+            <svg class="footer-connect__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <div>
+              <span class="footer-connect__name">Ritesh Thosare</span>
+              <a href="mailto:thosare.ritesh@ecell-iitkgp.co.in">thosare.ritesh@ecell-iitkgp.co.in</a>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col__heading">Quick Access</h3>
+          <ul class="footer-col__list">
+            <li><a href="index.html#home-section">Home</a></li>
+            <li><a href="index.html#testimonial-section">RMSoEE</a></li>
+            <li><a href="index.html#contact-section">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="editorial-footer__bottom">
+        &copy; <span id="yearNowArchive"></span> Entrepreneurship Cell, IIT Kharagpur. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const editions = [
+      {
+        year: "2026",
+        edition: "20TH EDITION",
+        theme: "20 Years of E-Cell: Building an Enterprising India",
+        date: "IIT Kharagpur Campus · Milestone Edition",
+        cover: "assets/gallery/IMG_4074.jpg",
+        description:
+          "Marking two decades since Entrepreneurship Cell was founded at IIT Kharagpur in 2006, the landmark 20th Global Entrepreneurship Summit united 20 years of founders, alumni operators, venture funds, and campus innovators—backed by KGP Forge, Million At Stake, and Empresario.",
+        highlights: [
+          { title: "20-Year Heritage Keynote", description: "Founders, alumni leaders, and ecosystem pioneers gathered across Netaji Auditorium and Open Air Amphitheater." },
+          { title: "Venture Acceleration", description: "Dedicated showcase tracks through KGP Forge, Empresario finals, and Million At Stake investor pitches." },
+          { title: "Two Decades of Impact", description: "Honoring over 2 Lakh students reached, 2,000+ startups supported, and 250+ active mentors nationwide." }
+        ],
+        photos: [
+          { src: "assets/gallery/IMG_4074.jpg", alt: "Global Entrepreneurship Summit 2026 auditorium keynote stage at IIT Kharagpur" },
+          { src: "assets/work_1_md-DT05Q56C.jpg", alt: "GES 20th Edition amphitheater evening keynote" },
+          { src: "assets/work_4_full-D48PtG3O.jpg", alt: "Startup acceleration mentorship and discussion" },
+          { src: "assets/work_7_a_md-CQyh96oU.jpg", alt: "Student founders recognized at the 20th GES milestone" }
+        ],
+        resources: [
+          { title: "Official Global Entrepreneurship Summit Portal", url: "https://ges.ecell-iitkgp.org/" },
+          { title: "Return to E-Cell 20-Year Showcase", url: "index.html" }
+        ]
+      },
+      {
+        year: "2025",
+        edition: "19TH EDITION",
+        theme: "Two decades of builders, founders & frontier innovation",
+        date: "IIT Kharagpur Campus",
+        cover: "assets/archive/Copy_of_1739252870722.jpg",
+        description:
+          "The 2025 Global Entrepreneurship Summit convened student founders, unicorn builders, venture capital funds, and campus innovators across keynotes, pitch stages, and fireside dialogues.",
+        highlights: [
+          { title: "Summit Highlights", description: "Flagship keynotes at the Netaji Auditorium and Open Air Amphitheater." },
+          { title: "Speakers & Sessions", description: "Fireside panels featuring startup founders, operators, and early-stage investors." },
+          { title: "Achievements", description: "Record student founder participation across Empresario and Million At Stake." }
+        ],
+        photos: [
+          { src: "assets/archive/Copy_of_1739252870722.jpg", alt: "Global Entrepreneurship Summit 2025 showcase and team at IIT Kharagpur" },
+          { src: "assets/work_1_md-DT05Q56C.jpg", alt: "GES amphitheater evening keynote" },
+          { src: "assets/work_2_md-DJ9TZPw4.jpg", alt: "Founder pitching session to jury panel" },
+          { src: "assets/work_7_a_md-CQyh96oU.jpg", alt: "Winning startup teams at IIT Kharagpur" }
+        ],
+        resources: [
+          { title: "Official Global Entrepreneurship Summit Portal", url: "https://ges.ecell-iitkgp.org/" },
+          { title: "Empresario Business Model Competition", url: "https://www.empresario.ecell-iitkgp.co.in/" }
+        ]
+      },
+      {
+        year: "2024",
+        edition: "18TH EDITION",
+        theme: "Scaling deep-tech & student ventures from campus to market",
+        date: "IIT Kharagpur Campus",
+        cover: "assets/work_3_md-AgNFOjw6.jpg",
+        description:
+          "GES 2024 brought together early-stage founders and ecosystem leaders for structured pitch tracks, workshops, and mentorship sessions across emerging sectors.",
+        highlights: [
+          { title: "Summit Highlights", description: "Multi-day summit connecting campus teams with national startup networks." },
+          { title: "Speakers & Sessions", description: "Product building, fundraising, and operator-led masterclasses." },
+          { title: "Achievements", description: "National outreach across 50+ colleges through EAD-LSM qualifiers." }
+        ],
+        photos: [
+          { src: "assets/work_3_md-AgNFOjw6.jpg", alt: "Fireside chat on stage during GES" },
+          { src: "assets/work_4_full-D48PtG3O.jpg", alt: "Mentorship and pitch room discussion" },
+          { src: "assets/work_8_md-DNZ34xPc.jpg", alt: "Local Startups Meet showcase" }
+        ],
+        resources: [
+          { title: "Entrepreneurship Awareness Drive (EAD)", url: "https://ead.ecell-iitkgp.org/" },
+          { title: "Million At Stake Pitch Track", url: "https://launchpad.iitkgp.ac.in/" }
+        ]
+      }
+    ];
+
+    function escapeHTML(value = "") {
+      return String(value).replace(/[&<>"']/g, ch => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+      })[ch]);
+    }
+
+    const editionGrid = document.getElementById("edition-grid");
+    const editionCount = document.getElementById("edition-count");
+
+    function renderEditions() {
+      editionCount.textContent = `${editions.length} EDITION${editions.length === 1 ? "" : "S"}`;
+
+      editionGrid.innerHTML = editions.map(edition => `
+        <article class="flip-card">
+          <div class="flip-inner">
+            <div class="card-face card-front">
+              <div class="card-image-wrap">
+                <div class="card-image-fallback">
+                  <strong>${escapeHTML(edition.year)}</strong>
+                  <span>${escapeHTML(edition.edition)}</span>
+                </div>
+                <img class="card-image" src="${escapeHTML(edition.cover)}" alt="GES ${escapeHTML(edition.year)}" loading="lazy" onerror="this.style.display='none'">
+              </div>
+              <div class="card-front-bottom">
+                <div>
+                  <div class="card-year">${escapeHTML(edition.year)}</div>
+                  <span class="card-edition-label">GLOBAL ENTREPRENEURSHIP SUMMIT</span>
+                </div>
+                <button class="flip-trigger" type="button" aria-label="Flip ${escapeHTML(edition.year)} card">&#8599;</button>
+              </div>
+            </div>
+
+            <div class="card-face card-back">
+              <div>
+                <span class="back-kicker">${escapeHTML(edition.edition)} &middot; GES</span>
+                <h3>GES ${escapeHTML(edition.year)}</h3>
+                <p>${escapeHTML(edition.theme)}</p>
+                <p>Discover the edition's highlights, experiences, and archival gallery.</p>
+              </div>
+              <a class="explore-link" href="?edition=${encodeURIComponent(edition.year)}">
+                <span>EXPLORE EDITION</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    renderEditions();
+
+    editionGrid.addEventListener("click", event => {
+      const button = event.target.closest(".flip-trigger");
+      if (!button) return;
+      const card = button.closest(".flip-card");
+      if (card) card.classList.toggle("is-flipped");
+    });
+
+    const topNavWrap = document.querySelector(".top-nav-wrap");
+    const menuToggle = document.getElementById("menu-toggle");
+    const mainNav = document.querySelector(".main-nav");
+    const mainNavLinks = Array.from(mainNav.querySelectorAll("a[href^='#']"));
+
+    const pillOverlay = document.createElement("div");
+    pillOverlay.className = "main-nav__pill-overlay";
+    pillOverlay.setAttribute("aria-hidden", "true");
+    mainNavLinks.forEach((link) => {
+      const clone = document.createElement("span");
+      clone.className = "main-nav__pill-clone";
+      clone.textContent = link.textContent;
+      pillOverlay.appendChild(clone);
+    });
+    mainNav.appendChild(pillOverlay);
+
+    function syncArchivePill(activeLink) {
+      const trackW = mainNav.clientWidth;
+      if (!trackW || !activeLink) return;
+      const left = activeLink.offsetLeft;
+      const right = Math.max(0, trackW - (left + activeLink.offsetWidth));
+      pillOverlay.style.clipPath = `inset(0px ${right.toFixed(1)}px 0px ${left.toFixed(1)}px round 999px)`;
+    }
+
+    let manualNavTarget = null;
+    let manualNavTimer = 0;
+
+    menuToggle.addEventListener("click", () => {
+      const open = mainNav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+      if (open && topNavWrap) topNavWrap.classList.remove("is-nav-hidden");
+    });
+    mainNavLinks.forEach(link => {
+      link.addEventListener("click", () => {
+        manualNavTarget = link.getAttribute("href").slice(1);
+        window.clearTimeout(manualNavTimer);
+        manualNavTimer = window.setTimeout(() => { manualNavTarget = null; }, 900);
+        mainNavLinks.forEach(l => l.classList.toggle("is-active", l === link));
+        syncArchivePill(link);
+        mainNav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    let lastScrollY = window.scrollY;
+    let scrollTick = false;
+    function updateArchiveNav() {
+      scrollTick = false;
+      const curY = window.scrollY;
+      const deltaY = curY - lastScrollY;
+      if (topNavWrap && !mainNav.classList.contains("open")) {
+        if (curY <= 48) topNavWrap.classList.remove("is-nav-hidden");
+        else if (deltaY > 6 && curY > 96) topNavWrap.classList.add("is-nav-hidden");
+        else if (deltaY < -4) topNavWrap.classList.remove("is-nav-hidden");
+      }
+      lastScrollY = curY;
+
+      const sections = ["home", "editions", "memories"];
+      let activeId = "home";
+      if (curY + window.innerHeight >= document.documentElement.scrollHeight - 24) {
+        activeId = "memories";
+      } else {
+        const probe = curY + window.innerHeight * 0.4;
+        for (const id of sections) {
+          const el = document.getElementById(id);
+          if (el && el.offsetTop <= probe) activeId = id;
+        }
+      }
+      const targetId = manualNavTarget || activeId;
+      let activeLink = mainNavLinks[0];
+      mainNavLinks.forEach(link => {
+        const match = link.getAttribute("href").slice(1) === targetId;
+        link.classList.toggle("is-active", match);
+        if (match) activeLink = link;
+      });
+      syncArchivePill(activeLink);
+    }
+
+    window.addEventListener("scroll", () => {
+      if (!scrollTick) { scrollTick = true; requestAnimationFrame(updateArchiveNav); }
+    }, { passive: true });
+    window.addEventListener("resize", () => {
+      const cur = mainNav.querySelector("a.is-active");
+      if (cur) syncArchivePill(cur);
+    }, { passive: true });
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => {
+        const cur = mainNav.querySelector("a.is-active");
+        if (cur) syncArchivePill(cur);
+      });
+    }
+    updateArchiveNav();
+
+    function renderEditionPage() {
+      const params = new URLSearchParams(window.location.search);
+      const requestedYear = params.get("edition");
+      if (!requestedYear) return;
+
+      const edition = editions.find(item => item.year === requestedYear);
+      document.getElementById("archive-view").hidden = true;
+      document.getElementById("edition-view").hidden = false;
+
+      if (!edition) {
+        document.getElementById("edition-view").innerHTML = `
+          <section class="section-shell" style="padding-top:6rem;padding-bottom:6rem">
+            <h1 style="font-family:var(--font-display);font-size:clamp(2.4rem,5vw,3.5rem);margin:0 0 0.75rem;">Edition not found.</h1>
+            <p style="color:var(--ink-soft);margin-bottom:1.5rem;">This edition has not been added to the archive yet.</p>
+            <a class="back-link" href="ges-archive.html">&#8592; BACK TO ALL EDITIONS</a>
+          </section>
+        `;
+        return;
+      }
+
+      document.title = `GES ${edition.year} | GES Archive`;
+      document.getElementById("detail-year").textContent = `GES ${edition.year}`;
+      document.getElementById("detail-theme").textContent = edition.theme;
+      document.getElementById("detail-date").textContent = `IIT Kharagpur · ${edition.date}`;
+      document.getElementById("detail-description").textContent = edition.description;
+
+      const cover = document.getElementById("detail-cover");
+      cover.src = edition.cover;
+      cover.alt = `GES ${edition.year} cover`;
+      cover.addEventListener("error", () => { cover.style.display = "none"; });
+
+      document.getElementById("detail-highlights").innerHTML = edition.highlights.length
+        ? edition.highlights.map((item, idx) => `
+            <article class="detail-highlight">
+              <span>0${idx + 1}</span>
+              <h3>${escapeHTML(item.title)}</h3>
+              <p>${escapeHTML(item.description)}</p>
+            </article>
+          `).join("")
+        : `<p class="gallery-empty">Edition highlights will be added soon.</p>`;
+
+      const gallery = document.getElementById("detail-gallery");
+      gallery.innerHTML = edition.photos.length
+        ? edition.photos.map(photo => `
+            <figure>
+              <img src="${escapeHTML(photo.src)}" alt="${escapeHTML(photo.alt || "GES event photograph")}" loading="lazy" onerror="this.closest('figure').style.display='none'">
+            </figure>
+          `).join("")
+        : `<p class="gallery-empty">Approved photographs for this edition will be added here.</p>`;
+
+      const resources = document.getElementById("detail-resources");
+      resources.innerHTML = edition.resources.length
+        ? edition.resources.map(res => {
+            const external = /^https?:\/\//i.test(res.url);
+            return `
+              <a class="resource-row" href="${escapeHTML(res.url)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ''}>
+                <span>${escapeHTML(res.title)}</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            `;
+          }).join("")
+        : `<p class="resource-empty">Official brochures, reports, and links will be added when available.</p>`;
+    }
+
+    renderEditionPage();
+
+    (function initThemeToggle() {
+      const root = document.documentElement;
+      const btn = document.getElementById("themeToggle");
+      if (!btn) return;
+      const reducedMq = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+
+      function buildWavyInkKeyframes(ox, oy, maxR) {
+        const steps = 56;
+        const ptsCount = 96;
+        const vw = window.innerWidth;
+        const vh = window.innerHeight;
+        // 14 ink splinters scattered across the viewport
+        const splinters = [
+          { x: vw * 0.72, y: vh * 0.22, len: 42, wid: 11, rot: -0.55, at: 0.16 },
+          { x: vw * 0.56, y: vh * 0.16, len: 30, wid: 8,  rot: -0.95, at: 0.22 },
+          { x: vw * 0.84, y: vh * 0.42, len: 48, wid: 12, rot:  0.42, at: 0.20 },
+          { x: vw * 0.64, y: vh * 0.38, len: 34, wid: 9,  rot:  0.78, at: 0.28 },
+          { x: vw * 0.44, y: vh * 0.28, len: 38, wid: 10, rot: -0.35, at: 0.32 },
+          { x: vw * 0.78, y: vh * 0.66, len: 44, wid: 12, rot:  0.88, at: 0.34 },
+          { x: vw * 0.50, y: vh * 0.54, len: 36, wid: 10, rot:  0.45, at: 0.38 },
+          { x: vw * 0.30, y: vh * 0.20, len: 40, wid: 10, rot: -0.62, at: 0.42 },
+          { x: vw * 0.35, y: vh * 0.48, len: 46, wid: 12, rot:  0.25, at: 0.45 },
+          { x: vw * 0.62, y: vh * 0.82, len: 42, wid: 11, rot:  1.15, at: 0.48 },
+          { x: vw * 0.22, y: vh * 0.68, len: 50, wid: 13, rot:  0.65, at: 0.52 },
+          { x: vw * 0.14, y: vh * 0.36, len: 36, wid: 9,  rot: -0.22, at: 0.56 },
+          { x: vw * 0.42, y: vh * 0.84, len: 44, wid: 11, rot:  0.92, at: 0.58 },
+          { x: vw * 0.12, y: vh * 0.86, len: 48, wid: 12, rot:  0.55, at: 0.62 }
+        ].map((sp) => {
+          let ang = Math.atan2(sp.y - oy, sp.x - ox);
+          if (ang < 0) ang += Math.PI * 2;
+          return { ...sp, ang, idx: Math.round((ang / (Math.PI * 2)) * ptsCount) % ptsCount };
+        });
+
+        const byIdx = new Map();
+        splinters.forEach((sp) => {
+          if (!byIdx.has(sp.idx)) byIdx.set(sp.idx, []);
+          byIdx.get(sp.idx).push(sp);
+        });
+
+        const driftX = (vw * 0.46 - ox) * 0.22;
+        const driftY = (vh * 0.52 - oy) * 0.22;
+        const keyframes = [];
+
+        for (let s = 0; s <= steps; s++) {
+          const t = s / steps;
+          // Single smooth S-curve (gentle start, fluid sweep, soft settle)
+          const p = t < 0.5
+            ? 4 * t * t * t
+            : 1 - Math.pow(-2 * t + 2, 3) / 2;
+          const waveAmp = Math.sin(Math.PI * Math.pow(t, 0.78));
+          const cx = ox + driftX * p;
+          const cy = oy + driftY * p;
+          const baseR = t >= 0.99 ? maxR * 1.65 : maxR * 1.18 * p;
+          const pts = [];
+
+          for (let i = 0; i < ptsCount; i++) {
+            const a = (i / ptsCount) * Math.PI * 2;
+            const wave = 1 + waveAmp * (
+              0.26 * Math.sin(3 * a + t * 3.1 + 0.4) +
+              0.17 * Math.cos(5 * a - t * 2.2) +
+              0.10 * Math.sin(8 * a + t * 3.8 + 1.2) +
+              0.055 * Math.cos(13 * a - 0.7)
+            );
+            const r = Math.max(2, baseR * wave);
+            const wx = cx + Math.cos(a) * r;
+            const wy = cy + Math.sin(a) * r;
+            pts.push(`${wx.toFixed(1)}px ${wy.toFixed(1)}px`);
+
+            const list = byIdx.get(i);
+            if (list) {
+              list.forEach((sp) => {
+                const distFromWave = Math.hypot(sp.x - cx, sp.y - cy) - r;
+                const localProg = Math.max(0, Math.min(1, (t - sp.at) / 0.22));
+                const fadeOut = distFromWave < 8 ? Math.max(0, (distFromWave + 28) / 36) : 1;
+                const scale = t >= 0.96 ? 0 : Math.sin(localProg * Math.PI * 0.5) * fadeOut;
+
+                if (scale > 0.04) {
+                  const L = sp.len * scale;
+                  const W = sp.wid * scale;
+                  const cosR = Math.cos(sp.rot);
+                  const sinR = Math.sin(sp.rot);
+                  // Elongated jagged ink splinter (8 vertices) + hairline bridge
+                  const shape = [
+                    [ L * 1.15,  0],
+                    [ L * 0.35,  W * 0.72],
+                    [-L * 0.25,  W * 0.95],
+                    [-L * 0.85,  W * 0.28],
+                    [-L * 1.05, -W * 0.12],
+                    [-L * 0.55, -W * 0.82],
+                    [ L * 0.15, -W * 0.65],
+                    [ L * 0.68, -W * 0.22]
+                  ];
+                  const firstX = sp.x + shape[0][0] * cosR - shape[0][1] * sinR;
+                  const firstY = sp.y + shape[0][0] * sinR + shape[0][1] * cosR;
+                  shape.forEach(([lx, ly]) => {
+                    const px = sp.x + lx * cosR - ly * sinR;
+                    const py = sp.y + lx * sinR + ly * cosR;
+                    pts.push(`${px.toFixed(1)}px ${py.toFixed(1)}px`);
+                  });
+                  pts.push(`${firstX.toFixed(1)}px ${firstY.toFixed(1)}px`);
+                  pts.push(`${wx.toFixed(1)}px ${wy.toFixed(1)}px`);
+                } else {
+                  for (let z = 0; z < 10; z++) pts.push(`${wx.toFixed(1)}px ${wy.toFixed(1)}px`);
+                }
+              });
+            }
+          }
+
+          keyframes.push({ clipPath: `polygon(${pts.join(",")})` });
+        }
+        return keyframes;
+      }
+
+      const syncTheme = (theme, persist) => {
+        root.setAttribute("data-theme", theme);
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", theme === "light" ? "#FCFBF7" : "#0E0A0A");
+        const nextLabel = theme === "light" ? "Switch to dark mode" : "Switch to light mode";
+        btn.setAttribute("aria-label", nextLabel);
+        btn.setAttribute("aria-pressed", String(theme === "light"));
+        if (persist) {
+          try { localStorage.setItem("ecell-theme", theme); } catch (e) {}
+        }
+      };
+      const cur = root.getAttribute("data-theme") || "dark";
+      syncTheme(cur, false);
+      btn.addEventListener("click", () => {
+        const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+        if (!document.startViewTransition || (reducedMq && reducedMq.matches)) {
+          syncTheme(next, true);
+          return;
+        }
+        const rect = btn.getBoundingClientRect();
+        const x = rect.left + rect.width / 2;
+        const y = rect.top + rect.height / 2;
+        const endRadius = Math.hypot(
+          Math.max(x, window.innerWidth - x),
+          Math.max(y, window.innerHeight - y)
+        );
+        const transition = document.startViewTransition(() => {
+          syncTheme(next, true);
+        });
+        transition.ready.then(() => {
+          root.animate(
+            buildWavyInkKeyframes(x, y, endRadius),
+            {
+              duration: 1080,
+              easing: "linear",
+              pseudoElement: "::view-transition-new(root)"
+            }
+          );
+        }).catch(() => {});
+      });
+      if (window.matchMedia) {
+        const mq = window.matchMedia("(prefers-color-scheme: light)");
+        mq.addEventListener("change", (ev) => {
+          try {
+            if (!localStorage.getItem("ecell-theme")) syncTheme(ev.matches ? "light" : "dark", false);
+          } catch (e) {}
+        });
+      }
+      const yearEl = document.getElementById("yearNowArchive");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
