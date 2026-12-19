@@ -1539,9 +1539,20 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: 64% 38%;
-      opacity: 0.78;
-      filter: saturate(0.88) contrast(1.06) brightness(0.76);
+      object-position: 62% 52%;
+      opacity: 0.82;
+      filter: saturate(1.06) contrast(1.08) brightness(0.74);
+      transform-origin: 62% 52%;
+      animation: hero-bg-drift 22s ease-in-out infinite alternate;
+    }
+
+    @keyframes hero-bg-drift {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.06); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-bg-img { animation: none; }
     }
 
     .hero-aura {
@@ -1550,8 +1561,9 @@
       z-index: 1;
       pointer-events: none;
       background:
-        linear-gradient(96deg, rgba(14, 10, 10, 0.92) 0%, rgba(14, 10, 10, 0.76) 40%, rgba(14, 10, 10, 0.25) 72%, rgba(14, 10, 10, 0.42) 100%),
-        linear-gradient(180deg, rgba(14, 10, 10, 0.32) 0%, transparent 25%, rgba(14, 10, 10, 0.75) 100%);
+        radial-gradient(ellipse 60% 55% at 72% 54%, rgba(226, 184, 87, 0.14) 0%, transparent 65%),
+        linear-gradient(96deg, rgba(14, 10, 10, 0.94) 0%, rgba(14, 10, 10, 0.78) 42%, rgba(14, 10, 10, 0.28) 74%, rgba(14, 10, 10, 0.48) 100%),
+        linear-gradient(180deg, rgba(14, 10, 10, 0.36) 0%, transparent 28%, rgba(14, 10, 10, 0.78) 100%);
     }
 
     .hero-inner {
@@ -1976,7 +1988,7 @@
       align-items: start;
       gap: 1.5rem;
       padding: clamp(1.75rem, 2.5vw, 2.35rem);
-      border: 1px solid rgba(255, 123, 102, 0.16);
+      border: 1px solid rgba(226, 184, 87, 0.22);
       border-radius: var(--sc-r-md);
       background: var(--sc-surface);
       box-shadow: var(--sc-elev);
@@ -1994,8 +2006,8 @@
 
     .pillar-card:hover {
       transform: translateY(-4px);
-      border-color: rgba(255, 123, 102, 0.45);
-      box-shadow: 0 22px 44px -16px rgba(0, 0, 0, 0.72), 0 0 24px -10px rgba(244, 122, 104, 0.25);
+      border-color: rgba(226, 184, 87, 0.65);
+      box-shadow: 0 22px 44px -16px rgba(0, 0, 0, 0.72), 0 0 24px -10px rgba(226, 184, 87, 0.25);
     }
 
     [data-theme="light"] .pillar-card:hover {
@@ -2009,9 +2021,9 @@
       display: grid;
       place-items: center;
       border-radius: 10px;
-      background: rgba(255, 123, 102, 0.12);
-      border: 1px solid rgba(255, 123, 102, 0.35);
-      color: #FF7B66;
+      background: rgba(226, 184, 87, 0.12);
+      border: 1px solid rgba(226, 184, 87, 0.35);
+      color: var(--sc-accent);
       font-family: var(--sc-font-mono);
       font-size: 0.92rem;
       font-weight: 700;
@@ -2026,12 +2038,6 @@
     }
 
     .pillar-card:hover .pillar-card__orb {
-      background: #E05A47;
-      border-color: #E05A47;
-      color: #160806;
-    }
-
-    [data-theme="light"] .pillar-card:hover .pillar-card__orb {
       background: var(--sc-accent);
       border-color: var(--sc-accent);
       color: var(--sc-accent-ink);
@@ -2039,16 +2045,12 @@
 
     .pillar-card__kicker {
       margin-bottom: 0.5rem;
-      color: #FF7B66;
+      color: var(--sc-accent);
       font-family: var(--sc-font-mono);
       font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-    }
-
-    [data-theme="light"] .pillar-card__kicker {
-      color: var(--sc-accent);
     }
 
     .pillar-card__title {
@@ -3569,6 +3571,20 @@
       <span class="intro-edition-tag">20TH EDITION ARCHIVE &middot; 2006 - 2026</span>
     </div>
   </div>
+  <script>
+    (function () {
+      try {
+        if (sessionStorage.getItem('ecell-intro-seen') === '1') {
+          document.body.classList.remove('is-intro-locked');
+          var s = document.getElementById('introStage');
+          if (s) {
+            s.style.display = 'none';
+            s.setAttribute('aria-hidden', 'true');
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
 
   <span data-sc-progress></span>
   <div class="sc-grain" aria-hidden="true"></div>
@@ -3665,7 +3681,7 @@
     <section id="home-section" class="hero-section">
       <div class="hero-stage" id="heroStage">
         <div class="hero-bg-wrap" aria-hidden="true">
-          <img class="hero-bg-img" src="assets/gallery/IMG_20260131_184034.jpg" width="1920" height="1440" alt="" loading="eager" fetchpriority="high" decoding="async">
+          <img class="hero-bg-img" src="assets/hero-ges-2026.jpg" width="1600" height="1200" alt="" loading="eager" fetchpriority="high" decoding="async">
         </div>
         <div class="hero-aura" aria-hidden="true"></div>
 
@@ -4313,6 +4329,16 @@
 
       if (!stage || !photoStage || !curveProg || !pixelCanvas || !cameraTrack) return;
 
+      try {
+        if (sessionStorage.getItem('ecell-intro-seen') === '1') {
+          document.body.classList.remove('is-intro-locked');
+          stage.style.display = 'none';
+          stage.setAttribute('aria-hidden', 'true');
+          return;
+        }
+        sessionStorage.setItem('ecell-intro-seen', '1');
+      } catch (e) {}
+
       const introYears = [
         { year: '2006', label: 'Inaugurated at KGP', info: 'Ignited campus founder culture.', img: "assets/gallery/IMG_20250208_150938.jpg" },
         { year: '2010', label: 'First GES Edition', info: 'Uniting founders, VCs & builders.', img: "assets/gallery/20250208_190733.jpg" },
@@ -4578,6 +4604,10 @@
       function enterMainSite() {
         if (closed) return;
         closed = true;
+        try { sessionStorage.setItem('ecell-intro-seen', '1'); } catch (e) {}
+        if (document.activeElement && stage.contains(document.activeElement)) {
+          document.activeElement.blur();
+        }
         closeTime = performance.now();
         stage.classList.add('is-zooming');
         document.body.classList.remove('is-intro-locked');
