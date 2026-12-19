@@ -3010,7 +3010,7 @@
     .circular-gallery {
       position: relative;
       width: 100%;
-      height: clamp(400px, 48vw, 560px);
+      height: clamp(430px, 50vw, 600px);
       margin-top: var(--sc-5);
       overflow: hidden;
       cursor: grab;
@@ -3031,10 +3031,10 @@
       position: absolute;
       top: 50%;
       left: 50%;
-      width: clamp(275px, 34vw, 440px);
-      height: clamp(210px, 24vw, 315px);
-      margin-left: calc(clamp(275px, 34vw, 440px) * -0.5);
-      margin-top: calc(clamp(210px, 24vw, 315px) * -0.5);
+      width: clamp(310px, 38vw, 500px);
+      height: clamp(235px, 27vw, 360px);
+      margin-left: calc(clamp(310px, 38vw, 500px) * -0.5);
+      margin-top: calc(clamp(235px, 27vw, 360px) * -0.5);
       border-radius: 18px;
       overflow: hidden;
       border: none;
@@ -5623,20 +5623,22 @@
         });
       }
 
-      if (prevBtn) prevBtn.addEventListener('click', () => goToSlide(activeIdx - 1));
-      if (nextBtn) nextBtn.addEventListener('click', () => goToSlide(activeIdx + 1));
+      if (prevBtn) prevBtn.addEventListener('click', () => { goToSlide(activeIdx - 1); resetAutoTimer(); });
+      if (nextBtn) nextBtn.addEventListener('click', () => { goToSlide(activeIdx + 1); resetAutoTimer(); });
 
       markers.forEach((btn, i) => {
-        btn.addEventListener('click', () => goToSlide(i));
+        btn.addEventListener('click', () => { goToSlide(i); resetAutoTimer(); });
       });
 
       track.addEventListener('keydown', (e) => {
         if (e.key === 'ArrowRight') {
           e.preventDefault();
           goToSlide(activeIdx + 1);
+          resetAutoTimer();
         } else if (e.key === 'ArrowLeft') {
           e.preventDefault();
           goToSlide(activeIdx - 1);
+          resetAutoTimer();
         }
       });
 
@@ -5654,6 +5656,35 @@
         const slideWidth = track.clientWidth || 0;
         if (slideWidth) track.scrollTo({ left: activeIdx * slideWidth, behavior: 'auto' });
       }, { passive: true });
+
+      let autoTimer = 0;
+      let isPaused = false;
+      let isInView = true;
+
+      function resetAutoTimer() {
+        window.clearInterval(autoTimer);
+        if (reducedMotion) return;
+        autoTimer = window.setInterval(() => {
+          if (!isPaused && isInView && !document.hidden) {
+            goToSlide(activeIdx + 1);
+          }
+        }, 2000);
+      }
+
+      shell.addEventListener('mouseenter', () => { isPaused = true; });
+      shell.addEventListener('mouseleave', () => { isPaused = false; });
+      shell.addEventListener('focusin', () => { isPaused = true; });
+      shell.addEventListener('focusout', () => { isPaused = false; });
+
+      const rmsoeeSection = document.getElementById('testimonial-section');
+      if ('IntersectionObserver' in window && rmsoeeSection) {
+        const rmsoeeObs = new IntersectionObserver((entries) => {
+          isInView = entries.some(e => e.isIntersecting);
+        }, { threshold: 0.15 });
+        rmsoeeObs.observe(rmsoeeSection);
+      }
+
+      resetAutoTimer();
     })();
 
     // ===== 5. AUTO-MOVING CIRCULAR CAROUSEL GALLERY (BEND = 3 ARC + PURE LARGER PHOTOGRAPHS) =====
