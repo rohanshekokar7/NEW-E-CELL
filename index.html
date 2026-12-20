@@ -2296,31 +2296,32 @@
       position: relative;
       overflow: hidden;
       background: var(--sc-surface);
+      border: 1px solid rgba(226, 184, 87, 0.16);
       border-radius: var(--sc-r-md);
-      padding: var(--sc-6);
+      padding: clamp(1.5rem, 2.4vw, 2rem);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: var(--sc-4);
       cursor: pointer;
-      transition: transform 280ms var(--sc-ease-expo), box-shadow 260ms var(--sc-ease-out), background-color 220ms ease;
-    }
-
-    .init-card--flagship {
-      background: var(--sc-surface-2);
+      box-shadow: var(--sc-elev);
+      transition: transform 280ms var(--sc-ease-expo), border-color 240ms ease, box-shadow 260ms var(--sc-ease-out), background-color 220ms ease;
     }
 
     [data-theme="light"] .init-card {
       background: linear-gradient(145deg, #FCFBF6 0%, #F6F1E5 100%);
-      border: 1px solid rgba(130, 90, 18, 0.13);
+      border: 1px solid rgba(130, 90, 18, 0.15);
+      box-shadow: 0 12px 28px -14px rgba(35, 27, 18, 0.12), inset 0 1px 0 #FFFFFF;
     }
 
-    [data-theme="light"] .init-card--flagship {
-      background: linear-gradient(145deg, #FAF6EC 0%, #F1E9D6 100%);
-      border-color: rgba(130, 90, 18, 0.22);
+    .init-card__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: nowrap;
+      gap: 0.65rem;
+      min-height: 46px;
     }
-
-    .init-card__top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; }
 
     .init-card__emblem-wrap {
       display: inline-flex;
@@ -2344,9 +2345,9 @@
 
     .init-card__emblem img,
     .init-card__emblem svg {
-      height: 36px;
+      height: 34px;
       width: auto;
-      max-width: 128px;
+      max-width: 112px;
       object-fit: contain;
       transition: filter 260ms var(--sc-ease-expo), transform 260ms var(--sc-ease-expo);
     }
@@ -2402,6 +2403,11 @@
     @media (hover: hover) and (pointer: fine) {
       .init-card:hover {
         transform: translateY(-4px);
+        border-color: rgba(226, 184, 87, 0.55);
+        box-shadow: var(--sc-elev-hover);
+      }
+      [data-theme="light"] .init-card:hover {
+        border-color: rgba(130, 90, 18, 0.35);
       }
       .init-card:hover .init-card__emblem-wrap { transform: scale(1.03); }
       .init-card:hover .init-card__emblem img.logo-white-to-color {
@@ -2441,8 +2447,8 @@
         transform: scale(1.08);
         filter: drop-shadow(0 2px 8px rgba(226, 184, 87, 0.3));
       }
-      [data-theme="light"] .init-card:hover .init-svg .svg-p-fill { fill: #FFFDF8; }
-      [data-theme="light"] .init-card:hover .init-svg .svg-p-stroke { stroke: #FFFDF8; }
+      [data-theme="light"] .init-card:hover .init-svg .svg-p-fill { fill: var(--sc-accent-deep); }
+      [data-theme="light"] .init-card:hover .init-svg .svg-p-stroke { stroke: var(--sc-accent-deep); }
     }
 
     .init-card.is-popped { background: var(--sc-surface-2); }
@@ -2471,26 +2477,27 @@
     .init-card.is-popped .init-svg .svg-s-fill { fill: #FFD166; opacity: 1; }
     .init-card.is-popped .init-svg .svg-p-stroke { stroke: var(--sc-accent-bright); }
     .init-card.is-popped .init-svg .svg-s-stroke { stroke: #38BDF8; opacity: 1; }
-    [data-theme="light"] .init-card.is-popped .init-svg .svg-p-fill { fill: #FFFDF8; }
-    [data-theme="light"] .init-card.is-popped .init-svg .svg-p-stroke { stroke: #FFFDF8; }
+    [data-theme="light"] .init-card.is-popped .init-svg .svg-p-fill { fill: var(--sc-accent-deep); }
+    [data-theme="light"] .init-card.is-popped .init-svg .svg-p-stroke { stroke: var(--sc-accent-deep); }
 
     .init-card__badge {
       font-family: var(--sc-font-mono);
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       font-weight: 600;
       letter-spacing: 0.06em;
       text-transform: uppercase;
       color: var(--sc-accent);
-      background: var(--sc-surface-2);
-      padding: 0.34rem 0.78rem;
+      background: rgba(226, 184, 87, 0.08);
+      border: 1px solid rgba(226, 184, 87, 0.24);
+      padding: 0.28rem 0.68rem;
       border-radius: 999px;
       white-space: nowrap;
+      flex-shrink: 0;
     }
 
-    .init-card--flagship .init-card__badge {
-      background: var(--sc-accent);
-      color: var(--sc-accent-ink);
-      font-weight: 700;
+    [data-theme="light"] .init-card__badge {
+      background: rgba(130, 90, 18, 0.07);
+      border-color: rgba(130, 90, 18, 0.2);
     }
 
     .init-card__title {
@@ -3825,7 +3832,7 @@
         <div class="init-header sc-stack" data-sc-in>
           <h2 class="sc-display sc-display--lg">Our Initiatives</h2>
           <div class="section-divider" aria-hidden="true"></div>
-          <p class="sc-body">Nine flagship programs driving campus innovation and startup acceleration, culminating in the 20th Global Entrepreneurship Summit.</p>
+          <p class="sc-body">Nine signature programs driving campus innovation and startup acceleration, culminating in the 20th Global Entrepreneurship Summit.</p>
         </div>
 
         <div class="init-grid" id="initiativesGrid" data-sc-in data-sc-stagger="65"></div>
@@ -5352,8 +5359,8 @@
     const initiatives = [
       {
         title: 'Global Entrepreneurship Summit',
-        badge: '20th GES Flagship',
-        isFlagship: true,
+        badge: '20th Edition Summit',
+        isFlagship: false,
         url: 'https://ges.ecell-iitkgp.org/',
         emblem: `<img class="logo-ges-adaptive" src="assets/GES-ByYxIpDd.png" width="122" height="30" alt="Global Entrepreneurship Summit logo" loading="lazy" decoding="async">`,
         desc: "The Global Entrepreneurship Summit is E-Cell IIT Kharagpur's flagship event, uniting entrepreneurs, investors, and innovators from around the world. Through talks, workshops, and competitions, GES fosters idea exchange, networking, and inspiration for emerging entrepreneurs."
