@@ -5902,11 +5902,12 @@
       const el = document.getElementById(id);
       if (el) el.addEventListener('input', () => el.removeAttribute('aria-invalid'));
     });
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const nameInput = document.getElementById('name');
       const emailInput = document.getElementById('email');
       const msgInput = document.getElementById('message');
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
       const name = nameInput.value.trim();
       const email = emailInput.value.trim();
       const msg = msgInput.value.trim();
@@ -5921,9 +5922,42 @@
         else { msgInput.setAttribute('aria-invalid', 'true'); msgInput.focus(); }
         return;
       }
-      status.classList.add('is-success');
-      status.textContent = 'Your message was sent, thank you!';
-      e.target.reset();
+
+      const origBtnText = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending…';
+      status.textContent = '';
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/ghuge.chaitanya@ecell-iitkgp.co.in', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            name,
+            email,
+            message: msg,
+            _subject: `New E-Cell Website Inquiry from ${name}`,
+            _replyto: email,
+            _template: 'table'
+          })
+        });
+        if (!res.ok) throw new Error('Form submission failed');
+        status.classList.add('is-success');
+        status.textContent = 'Your message was sent, thank you!';
+        contactForm.reset();
+      } catch (err) {
+        const subject = encodeURIComponent(`E-Cell Website Inquiry from ${name}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${msg}`);
+        window.location.href = `mailto:ghuge.chaitanya@ecell-iitkgp.co.in?subject=${subject}&body=${body}`;
+        status.classList.add('is-error');
+        status.textContent = 'Opening your email app to send the message to Chaitanya…';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = origBtnText;
+      }
     });
 
     ScrollCraft.mount(document.body);
